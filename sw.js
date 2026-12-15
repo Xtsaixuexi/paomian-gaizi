@@ -1,5 +1,5 @@
-const cacheName='paomian-gaizi-v1.0.1';
-const precache=['./','./index.html','./style.css','./app.js','./app.webmanifest','./assets/icon.png','./assets/small.png','./assets/desk.webp','./assets/lid.webp','./assets/class.webp','./assets/gym.webp'];
+const cacheName='paomian-gaizi-books-v2';
+const precache=['./','./index.html','./style.css','./app.js','./campus.js','./assets/math.webp','./assets/mayuan.webp','./assets/english.webp','./assets/job.webp','./assets/water.webp','./assets/linear.webp','./app.webmanifest','./assets/icon.png','./assets/small.png','./assets/desk.webp','./assets/lid.webp','./assets/class.webp','./assets/gym.webp'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(cacheName).then(c=>c.addAll(precache)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('paomian-gaizi-')&&k!==cacheName).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',e=>{
@@ -10,3 +10,4 @@ self.addEventListener('fetch',e=>{
    return hit||fetch(req);
  }));
 });
+

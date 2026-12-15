@@ -2,13 +2,13 @@
   "id": "./",
   "name": "泡面盖子",
   "short_name": "泡面盖子",
-  "description": "买来以为能改变命运，最后只改变了面条的软硬。",
+  "description": "今天的泡面是高数。左滑换课，轻点看书封。",
   "lang": "zh-CN",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#ffb421",
-  "theme_color": "#ffb421",
+  "background_color": "#00352b",
+  "theme_color": "#00352b",
   "icons": [
     {
       "src": "assets/icon.png",

@@ -113,3 +113,61 @@ nav.cluster{width:auto}
 .samples{gap:8px;margin:5px 0 10px}.samples button{height:53px}.samples span{font-size:13px}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+
+/* The slide fills the viewport. The artwork is laid out to the available stage. */
+#app.bookMode{background:var(--base,#00352b);color:white;transition:background .28s}
+.bookMode #stage{inset:calc(var(--top) + 54px) 0 calc(var(--foot) + 112px);overflow:hidden}
+.bookMode #lidBtn,.bookMode #lidBtn:active{width:100%;height:100%;border-radius:0;filter:none;transform:none;overflow:hidden;display:block;aspect-ratio:auto}
+#lidBtn canvas{pointer-events:none;display:block}
+.bookMode #lidBtn canvas{position:absolute;inset:0;width:100%;height:100%}
+.bookMode .cluster{background:#ffffff13;color:#fff;box-shadow:inset 0 0 0 1px #fff2}
+.bookMode #timer svg,.bookMode #clockText{color:var(--accent)}
+.bookMode #exportBtn{background:var(--accent);color:#151917}
+#hint{display:flex;align-items:center;justify-content:center;gap:20px;white-space:nowrap}
+.bookMode #hint{color:#ffffffd9;text-shadow:none}
+#progress{display:flex;align-items:center;gap:4px}
+#progress i{height:4px;width:15px;background:currentColor;opacity:.32;transition:.22s;width:clamp(9px,1.8vw,18px)}
+#progress .now{background:var(--accent);opacity:1;width:clamp(17px,3.2vw,32px)}
+#auto{gap:4px;padding:0 9px;font-size:15px}
+#auto svg{width:16px}
+#auto[aria-pressed=true]{background:#0002}
+.bookMode.immersive{background:#0c0e10}
+.bookMode.immersive #stage{inset:0}
+#app.immersive .clock{display:none}
+#app.bookMode.editing #stage{inset:0 0 calc(var(--panel) + var(--foot) + 12px)}
+#bookList{width:min(568px,94vw)}
+#grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px 12px;margin:16px 0}
+#grid button{background:#f3e8d4;flex-direction:column;border-radius:13px;padding:10px 5px 8px;gap:9px;font-size:15px;overflow:hidden}
+#grid button img{height:clamp(66px,19vh,177px);max-width:100%;object-fit:contain;filter:drop-shadow(1px 2px 2px #0003)}
+#grid button[aria-pressed=true]{box-shadow:0 0 0 3px #d23913;color:#b73612}
+#grid button span{display:block;max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#credits a{border-bottom:1px solid #50200625;border-radius:0;display:flex;font-size:14px;justify-content:flex-start}
+summary{cursor:pointer;font-size:15px}
+#app #editor{color:var(--ink)}
+#app #original img{object-fit:contain}
+#app #original span{background:linear-gradient(transparent,#210904c9)}
+#app .clock.counting #clockText{display:none}
+@media(min-aspect-ratio:6/5) and (min-width:860px){
+ #app.bookMode.editing #stage{inset:0 calc(min(44vw,520px) + var(--edge) + 14px) 0 0}
+}
+@media(max-width:600px){
+ #app .top{left:10px;right:10px}
+ #app .top .cluster{gap:0;padding:2px}
+ #app #timer{padding:0 6px}
+ #timer svg{width:15px}
+ #app #auto{padding:0 6px}
+ #app #bottom{bottom:max(15px,env(safe-area-inset-bottom))}
+ #app .bookMode #stage{top:calc(var(--top) + 50px)}
+ nav.cluster{max-width:380px}
+ #hint{gap:12px;font-size:13px}
+}
+@media(max-width:342px){#app .clock #clockText{display:none}#app #auto{font-size:13px}}
+@media(max-height:530px) and (orientation:landscape){
+ #app.bookMode:not(.immersive):not(.editing) #stage{inset:54px 0 64px}
+ #app.bookMode.editing #stage{inset:0 calc(49vw + 15px) 0 0}
+ #app #bottom{bottom:5px}
+ #app .top{top:5px}
+ #app #hint{display:none}
+ #app #grid button img{height:82px}
+}
+

@@ -1,35 +1,38 @@
-# 泡面盖子 🍜
+# 泡面盖子 · 今天的泡面是高数
 
-**买来以为能改变命运，最后只改变了面条的软硬。**
+**极限没求出来，人先到极限了。**
 
-[点这里做你的泡面盖子](https://xtsaixuexi.github.io/paomian-gaizi/)
+[从高数开始，左滑换课](https://xtsaixuexi.github.io/paomian-gaizi/?course=math)
 
-[![泡面盖子，水课味。这课水得，面都泡开了。](assets/card.jpg)](https://xtsaixuexi.github.io/paomian-gaizi/)
+[![今天的泡面是高数，左滑切换教材](assets/card.jpg)](https://xtsaixuexi.github.io/paomian-gaizi/?course=math)
 
-你有过这样的东西吗？买来记笔记的 iPad、只翻过一页的教材、挂满衣服的跑步机。还有些课，水得够泡四年面。这些都是我的「泡面盖子」。
+## 把 iPad 变成一本课本
 
-## 换一张图，配一句话
+- **左滑、右滑**切换整本教材和吐槽，电脑上也可以用方向键。点「选课」可跳到任意一门。
+- **轻点课本**进入纯书封展示，再点一下返回。点「连播」后每三秒换一本，连播时也能切到纯书封。
+- **改图文**可换相册照片、改课程名和吐槽。每门课的修改单独保存。问号里的「还原本课」只还原当前一本。
+- **看圆盖**切换成圆形包装。**导出**可保存 1080 × 1440 的竖版海报或 1600 × 1600 的透明圆盖。复制的链接只指定内置课程，不会带上你的照片和改写。
+- 左上角可开三分钟计时。请让页面保持在前台，并让设备远离热汤和蒸汽。
 
-1. 点 **换图片**，从相册里选一张照片，或试试自带的教室和跑步机。拖动照片调整位置。勾选「整盖铺图」可以铺满圆盖。
-2. 点 **写吐槽**，起个口味名，写一句话。试试「自律味 · 我的三分钟热度，刚好泡面。」
-3. 点 **完成**。轻点圆盖隐藏工具栏，左右滑动换口味。点 **晒盖子** 可导出 1080 × 1440 的竖版封面或 1600 × 1600 的透明 PNG 圆盖。
-4. 想和朋友一起玩，点「复制同款链接」。对方打开的是空白起点和内置示例，看不到你的照片。
+## 六本教材
 
-左上角的 **开泡** 是真的三分钟计时器，可以暂停或重置。计时请保持页面在前台。盖子是用来展示的，设备请远离热水和蒸汽。
+| 选课 | 书目信息与封面来源 |
+| --- | --- |
+| [高数](https://xtsaixuexi.github.io/paomian-gaizi/?course=math) | [高等教育出版社《高等数学》第七版上册](https://abook.hep.com.cn/39663/) |
+| [马原](https://xtsaixuexi.github.io/paomian-gaizi/?course=mayuan) | [金陵科技学院《马克思主义基本原理》2023 年版](https://my.jit.edu.cn/info/1052/3572.htm) |
+| [就业规划](https://xtsaixuexi.github.io/paomian-gaizi/?course=job) | [清华大学出版社《大学生职业生涯规划与就业指导》](https://www.tup.tsinghua.edu.cn/bookscenter/book_10841301.html) |
+| [大学英语](https://xtsaixuexi.github.io/paomian-gaizi/?course=english) | [外语教学与研究出版社《新视野大学英语》第三版读写教程 1](https://heep.fltrp.com/book/detail?id=2454) |
+| [线代](https://xtsaixuexi.github.io/paomian-gaizi/?course=linear) | [高等教育出版社《工程数学 线性代数》第七版](https://xuanshu.hep.com.cn/front/h5Mobile/bookDetails?bookId=630508ea938b7cc2960ef14b) |
+| [水课](https://xtsaixuexi.github.io/paomian-gaizi/?course=water) | [高等教育出版社《水力学》第 5 版上册](https://xuanshu.hep.com.cn/front/h5Mobile/bookDetails?bookId=59ceff90ba9eb884cf81ff30) |
 
-## 在 iPad 上使用
+教材封面用于识别和评论对应教材，权利归原权利人。配文是校园玩笑，未获出版机构背书。「水课」用的是《水力学》书名的双关。项目不含教材内页。旧版圆盖、桌面及备用场景为 AI 生成素材。
 
-在 Safari 打开[应用](https://xtsaixuexi.github.io/paomian-gaizi/)，点分享按钮，选「添加到主屏幕」，如出现「作为网页 App 打开」请开启它。首次联网加载完成后可离线使用，清除网站数据后需要重新加载。[Apple 官方说明](https://support.apple.com/zh-cn/guide/ipad/ipad8f1f7a29/ipados)
+## iPad 与本地保存
 
-照片在本机处理，应用没有照片上传接口，也不含第三方分析脚本。最近一张完成的盖子保存在当前浏览器的 IndexedDB 中，浏览器可能清理本地存储。要留念请先导出。点右上角问号里的「恢复初始盖子」，可移除保存的作品。
+在 iPad Safari 打开应用，点分享，再点「添加到主屏幕」。[Apple 使用说明](https://support.apple.com/zh-cn/guide/ipad/ipad8f1f7a29/ipados)
+
+首次联网加载并缓存完成后可离线使用。照片在设备本地处理，作品保存在当前浏览器的 IndexedDB 中。清除网站数据会清除作品，请先导出。旧版有作品的用户可以从帮助面板找回。
 
 ## 本地运行
 
-纯静态 HTML、CSS、JavaScript 和 Canvas。内置桶盖、桌面、教室与跑步机为 AI 生成的示例素材。无需构建，也无需密钥。
-
-```sh
-python -m http.server 8080 --bind 127.0.0.1
-```
-
-浏览器访问 [本地预览](http://127.0.0.1:8080/)。另行部署时请用 HTTPS，替换应用和页面元数据中的同款链接，修改资源后更新 `sw.js` 中的缓存版本。
-
+静态 HTML、CSS、JavaScript 和 Canvas，无需安装依赖或填写密钥。在本目录运行 `python -m http.server 8080 --bind 127.0.0.1` 后访问 [本地预览](http://127.0.0.1:8080/)。更新文件后请同步修改 `sw.js` 缓存版本。
